@@ -1,0 +1,6 @@
+torch>=2.8,<2.11
+torch-geometric>=2.7,<2.9
+pygod==1.1.0
+numpy>=1.26,<3
+scipy>=1.11,<2
+scikit-learn>=1.4,<2
